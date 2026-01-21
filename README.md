@@ -100,6 +100,12 @@ StoreManagement
 - Suitable for Data Structures coursework and evaluation
 
 ---
+## Team members 
+- Maria
+- Tasneem Basem
+- lamis
+- Alanood
 
+---
 ## 📄 License
 This project is created for educational purposes.
